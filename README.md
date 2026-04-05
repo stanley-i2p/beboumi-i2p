@@ -1,4 +1,5 @@
 ## General
+This is an I2P transport hook for the **Biboumi IRC Gateway**. It uses LD_PRELOAD to intercept network calls.
 
 Modifying software is a pain. It takes time and effort and is not always feasible.
 This code is a straightforward hook that provides i2p integration, whitelisting and no clearnet leaking.
